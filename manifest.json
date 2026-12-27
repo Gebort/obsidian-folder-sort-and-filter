@@ -1,0 +1,9 @@
+{
+  "id": "stories-order",
+  "name": "Folder sort",
+  "version": "1.4.0",
+  "minAppVersion": "1.16.2",
+  "description": "Sort files and folders by name, creation date, or modification date. Set a default order, override it in subfolders, and filter items in each folder.",
+  "author": "Gebort",
+  "isDesktopOnly": true
+}
