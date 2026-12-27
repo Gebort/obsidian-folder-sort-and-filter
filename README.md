@@ -4,10 +4,14 @@ Sort notes and folders together in Obsidian’s File Explorer. Give each folder 
 
 ## Install or restore
 
+Open [Folder Sort and Filter in Obsidian Community](https://community.obsidian.md/plugins/stories-order) for installation status and updates.
+
+### Manual installation
+
 Requires Obsidian Desktop 1.16.2 or later. This plugin uses the local file system for folder timestamps.
 
 1. Download `main.js` and `manifest.json` from the [latest release](https://github.com/Gebort/obsidian-folder-sort-and-filter/releases/latest).
-2. Put both files directly in `<vault>/.obsidian/plugins/stories-order/`. The original plugin ID is retained for compatibility. When updating, keep your existing `data.json`.
+2. In your vault, create the `.obsidian/plugins/stories-order/` directory and put both files inside it. The original plugin ID is retained for compatibility. When updating, keep your existing `data.json`.
 3. Restart Obsidian. Enable **Folder Sort and Filter** under **Settings → Community plugins**.
 4. Open **Settings → Folder Sort and Filter** to choose your folders.
 
