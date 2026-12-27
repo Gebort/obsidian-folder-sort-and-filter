@@ -44,7 +44,7 @@ module.exports = class FolderSortAndFilter extends Plugin {
     this.refreshViews();
     const settings = { rules: Object.fromEntries(this.rules), defaultOrder: this.defaultOrder };
     this.pending = this.pending.then(() => this.saveData(settings)).catch(() => {
-      new Notice("Folder Sort & Filter — Could not save folder settings");
+      new Notice("Folder Sort and Filter — Could not save folder settings");
     });
   }
 
@@ -107,7 +107,7 @@ module.exports = class FolderSortAndFilter extends Plugin {
         if (views.has(view) || view.getViewType() !== "file-explorer") continue;
         const original = view.getSortedFolderItems;
         if (typeof original !== "function") {
-          new Notice("Folder Sort & Filter — Unsupported File Explorer version");
+          new Notice("Folder Sort and Filter — Unsupported File Explorer version");
           continue;
         }
         function sorted(folder) {

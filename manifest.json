@@ -1,7 +1,7 @@
 {
   "id": "stories-order",
-  "name": "Folder Sort & Filter",
-  "version": "1.5.0",
+  "name": "Folder Sort and Filter",
+  "version": "1.5.1",
   "minAppVersion": "1.16.2",
   "description": "Sort notes and folders together by name or date. Set per-folder filters and let subfolders inherit or override the sort order.",
   "author": "Gebort",

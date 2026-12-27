@@ -1,4 +1,4 @@
-# Folder Sort & Filter
+# Folder Sort and Filter
 
 Sort notes and folders together in Obsidian’s File Explorer. Give each folder its own order, inherit a parent’s order, or keep Obsidian’s native sorting. Filters control which items appear in each folder.
 
@@ -8,8 +8,8 @@ Requires Obsidian Desktop 1.16.2 or later. This plugin uses the local file syste
 
 1. Download `main.js` and `manifest.json` from the [latest release](https://github.com/Gebort/obsidian-folder-sort-and-filter/releases/latest).
 2. Put both files directly in `<vault>/.obsidian/plugins/stories-order/`. The original plugin ID is retained for compatibility. When updating, keep your existing `data.json`.
-3. Restart Obsidian. Enable **Folder Sort & Filter** under **Settings → Community plugins**.
-4. Open **Settings → Folder Sort & Filter** to choose your folders.
+3. Restart Obsidian. Enable **Folder Sort and Filter** under **Settings → Community plugins**.
+4. Open **Settings → Folder Sort and Filter** to choose your folders.
 
 For a separate backup of your preferences, save a private copy of `data.json` from the same directory. It can contain vault folder names. Restore it with Obsidian closed.
 
@@ -30,7 +30,7 @@ The plugin runs locally. It reads timestamps inside your vault and saves folder 
 
 Creation times depend on the local filesystem and may change after a copy or restore. A folder’s modification time is its directory timestamp. Editing a nested note may leave that timestamp unchanged.
 
-The plugin hooks the internal File Explorer method `getSortedFolderItems`. Obsidian updates or other plugins that replace this method can affect compatibility. Disable Folder Sort & Filter to restore the normal view.
+The plugin hooks the internal File Explorer method `getSortedFolderItems`. Obsidian updates or other plugins that replace this method can affect compatibility. Disable Folder Sort and Filter to restore the normal view.
 
 ## Development
 
