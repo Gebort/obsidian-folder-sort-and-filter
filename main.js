@@ -17,7 +17,7 @@ const filters = {
   content: "Notes and folders"
 };
 
-module.exports = class StoriesOrder extends Plugin {
+module.exports = class FolderSortAndFilter extends Plugin {
   orderFor(folder) {
     for (let current = folder; current && !current.isRoot(); current = current.parent) {
       const mode = this.rules.get(current.path)?.order;
@@ -44,14 +44,14 @@ module.exports = class StoriesOrder extends Plugin {
     this.refreshViews();
     const settings = { rules: Object.fromEntries(this.rules), defaultOrder: this.defaultOrder };
     this.pending = this.pending.then(() => this.saveData(settings)).catch(() => {
-      new Notice("Folder sort — Could not save folder settings");
+      new Notice("Folder Sort & Filter — Could not save folder settings");
     });
   }
 
   async onload() {
     const data = await this.loadData();
     this.defaultOrder = data?.defaultOrder ?? (data?.newestFirst ? "createdDesc" : "createdAsc");
-    this.rules = new Map(Object.entries(data?.rules ?? { Stories: true }).map(([key, value]) =>
+    this.rules = new Map(Object.entries(data?.rules ?? {}).map(([key, value]) =>
       [key, typeof value === "boolean" ? { order: value ? "default" : "off" } : value]));
     this.pending = Promise.resolve();
     this.addSettingTab(new FolderSettings(this.app, this));
@@ -107,7 +107,7 @@ module.exports = class StoriesOrder extends Plugin {
         if (views.has(view) || view.getViewType() !== "file-explorer") continue;
         const original = view.getSortedFolderItems;
         if (typeof original !== "function") {
-          new Notice("Folder sort — Unsupported File Explorer version");
+          new Notice("Folder Sort & Filter — Unsupported File Explorer version");
           continue;
         }
         function sorted(folder) {
