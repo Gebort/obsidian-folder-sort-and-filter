@@ -26,6 +26,8 @@ Set **Default sort order** to **Created · newest first**. Choose **Default** fo
 - The filter icon offers **All items**, **Notes only**, **Folders only**, or **Notes and folders**. A filter affects only the direct contents of that folder. Choose **All items** to reveal hidden items. No files are removed.
 - On a fresh install, all folders keep their native order until you choose a sort mode. Existing settings from Folder sort 1.4.0 are preserved.
 
+<img width="631" height="616" alt="image" src="https://github.com/user-attachments/assets/e92f059f-0b19-4bce-a562-8bad7f23dcd6" />
+
 ## Privacy
 
 The plugin runs locally. It reads timestamps inside your vault and saves folder preferences in its own settings file. It makes no network requests and collects no analytics.
